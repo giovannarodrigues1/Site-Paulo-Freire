@@ -1,0 +1,309 @@
+* {
+    font-family: 'Lato';
+}
+
+
+.nav-item {
+    margin: 0 1em;
+}
+
+ .navbar-nav {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+}
+
+
+.btn {
+    background-color: #fff;
+    font-family: 'Lato';
+    border: 1px solid #fff;
+
+}
+
+.btn:hover {
+    background-color: #9d9d9e;
+    color: #fff;
+    border: 1px solid #9d9d9e;
+}
+
+.colObras {
+    font-family: 'Lato';
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.obrasSubT {
+    color: #616161;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 19px;
+}
+
+.textBio {
+    font-family: 'Lato';
+    font-size: 20px;
+    text-align: justify;
+    color: #616161;
+    margin-top: 3.5em;
+}
+
+.imgIntro{
+    width: 23em;
+}
+
+.subTxt {
+    font-family: 'Lato';
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+.subTxt2 {
+    font-family: 'Lato';
+    font-size: 0.9em;
+}
+
+#footer {
+    background-color:#9e9e9e;
+    height: 200px;
+}
+
+.logo {
+    width: 125px;
+    margin-left: 150px;
+    padding-top: 28px;
+    
+}
+
+.redes {
+    width: 35px;
+}
+
+.redes2 {
+    width: 43px;
+}
+
+.footerRod {
+    text-decoration: none;
+    color: black;
+    font-family: 'Lato';
+}
+
+a.footerRod:hover {
+    color: #fff;
+    text-decoration: none;
+}
+
+.tituloRod {
+    font-size: 1.2em;
+    color: #000;
+    font-family: 'Lato';
+}
+
+.colfooter {
+    margin-left: 65px;
+    padding-top: 1em;
+}
+
+.colfooter2 {
+    padding-top: 1em;
+}
+
+.cont{
+    border: 1px black solid;
+}
+
+.capas{
+    width: 90%;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;}
+
+.capas2{
+    width: 90%;
+    height: 450px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.linha{
+    border: #9d9d9e solid 1px;
+    width: 89%;
+    margin-left: 110px;
+}
+
+
+.wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    width: 324px;
+    position: relative;
+}
+
+.content {
+    width: 90%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    background-color: rgba(13,14,32,0.77);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+.content:hover{
+    opacity: 1;
+}
+
+.content p {
+    font-size: 15px;
+    font-family: 'Lato';
+    color: #fff ;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+
+}
+
+.obras{
+    margin-top: -70px;
+}
+
+.subT{
+    font-family: 'Lato';
+    font-size: 40px;
+    color: #404040;
+    font-weight: bold;
+
+}
+
+.img{
+    width: 90%;
+    margin-top: -15px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.divpos{
+    margin-top: 30px;
+}
+
+.textSob {
+    font-family: 'Lato';
+    font-size: 20px;
+    text-align: justify;
+    color: #616161;
+}
+
+.fx{
+    
+    height: 500px;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+.T {
+    font-family: 'Lato';
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#mini-bannersob {
+    margin-bottom: 4em;
+}
+
+#mini-bannersob .cardsob {
+    padding: 2em 0.3em;
+    background-color: #fff;
+    border-radius: 0;
+    margin-bottom: 1.5em;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+#mini-bannersob .card-titlesob {
+    margin-bottom: 1.5em;
+}
+
+#mini-bannersob .btnsob{
+    margin-top: 1.5em;
+    padding: 0.6em 1.2em;
+    border-radius: 50px;
+}
+
+.obrasSubT2 {
+    color: #616161;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 0.8em;
+}
+
+.iconeInfo{
+    margin-top: 15px;
+    width:40px;
+    height: 40px;
+    float: left;
+    margin-left: -20px;
+}
+
+.legenda{
+    color: #616161;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 0.8em;
+    text-align: left;
+    margin-left: 70px;
+}
+
+.imginstituto {
+    width: 1000px;
+}
+
+.capasobras {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 210px;
+    border-radius: 3px;
+    height: 300px;
+}
+
+.linharight{
+    margin-left: 20%;
+    
+}
+
+.colleft{
+   margin-left: 110px;
+}
+
+.coltitulo{
+    text-align: center;
+    font-family: 'Lato';
+}
+
+.coltitulo2{
+    margin-left: 28px;
+}
+
+.subT2{
+    font-family: 'Lato';
+    font-size: 36px;
+    color: #404040;
+    font-weight: bold;
+}
+
+.colmargin {
+   margin-left: 110px;
+}
+
+.textBio2 {
+    font-family: 'Lato';
+    font-size: 20px;
+    text-align: justify;
+    color: #616161;
+    
+}
